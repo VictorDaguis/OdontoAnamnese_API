@@ -246,5 +246,5 @@ Para dúvidas ou sugestões, entre em contato com a equipe de desenvolvimento.
 ---
 
 **Versão:** 1.0  
-**Data:** Janeiro de 2024  
+**Data:** Novembro de 2025  
 **Status:** Desenvolvimento
